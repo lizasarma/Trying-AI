@@ -1,0 +1,40 @@
+# AI/ML for Photocatalysis
+
+## Project Overview
+This project demonstrates the application of machine learning techniques to predict photocatalytic pollutant removal using experimental-condition features.
+
+## Objective
+To develop and compare machine learning models for predicting tetracycline (TC) removal using catalyst composition and reaction parameters.
+
+## Dataset
+A synthetic demonstration dataset representing g-C3N4/ZnS-based photocatalytic tetracycline degradation.
+
+**Note:** The dataset is synthetic and is intended for learning and workflow demonstration, not as experimental research data.
+
+## Machine Learning Models
+- Random Forest Regression
+- Support Vector Regression (SVR)
+- Artificial Neural Network (ANN)
+
+## Workflow
+1. Dataset loading and inspection
+2. Data preprocessing
+3. Exploratory data analysis
+4. Model training
+5. Model evaluation
+6. Feature importance and model interpretation
+7. Prediction and constrained optimization
+
+## Evaluation Metrics
+- R²
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+
+## Tools and Libraries
+Python, Google Colab, Pandas, NumPy, Matplotlib, Scikit-learn, SHAP and Joblib.
+
+## Future Work
+Application of the workflow to publicly available experimental photocatalysis datasets and, subsequently, validated experimental data.
+
+## Author
+Chemistry Researcher | Photocatalysis and Materials Chemistry
